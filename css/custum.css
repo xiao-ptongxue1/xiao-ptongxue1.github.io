@@ -1,0 +1,19 @@
+#page-header {
+  height: 100vh !important;
+  min-height: 100vh !important;
+  max-height: 100vh !important;
+  overflow: hidden !important;
+}
+
+#page-header::before {
+  background-size: cover !important;
+  background-position: center center !important;
+  background-repeat: no-repeat !important;
+  z-index: 0 !important;
+}
+
+#page-header #site-info,
+#page-header #scroll-down {
+  position: relative;
+  z-index: 3 !important;
+}
